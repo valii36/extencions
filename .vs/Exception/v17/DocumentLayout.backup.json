@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ikinci Novbe\\source\\repos\\Exception\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5CB96C-0CF1-4375-B3F1-5B0778FF14C3}|exception\\exception.csproj|c:\\users\\ikinci novbe\\source\\repos\\exception\\exception\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5CB96C-0CF1-4375-B3F1-5B0778FF14C3}|exception\\exception.csproj|solutionrelative:exception\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5CB96C-0CF1-4375-B3F1-5B0778FF14C3}|exception\\exception.csproj|c:\\users\\ikinci novbe\\source\\repos\\exception\\exception\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5CB96C-0CF1-4375-B3F1-5B0778FF14C3}|exception\\exception.csproj|solutionrelative:exception\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5CB96C-0CF1-4375-B3F1-5B0778FF14C3}|exception\\exception.csproj|c:\\users\\ikinci novbe\\source\\repos\\exception\\exception\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5CB96C-0CF1-4375-B3F1-5B0778FF14C3}|exception\\exception.csproj|solutionrelative:exception\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5CB96C-0CF1-4375-B3F1-5B0778FF14C3}|exception\\exception.csproj|c:\\users\\ikinci novbe\\source\\repos\\exception\\exception\\extension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5CB96C-0CF1-4375-B3F1-5B0778FF14C3}|exception\\exception.csproj|solutionrelative:exception\\extension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5CB96C-0CF1-4375-B3F1-5B0778FF14C3}|exception\\exception.csproj|c:\\users\\ikinci novbe\\source\\repos\\exception\\exception\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5CB96C-0CF1-4375-B3F1-5B0778FF14C3}|exception\\exception.csproj|solutionrelative:exception\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5CB96C-0CF1-4375-B3F1-5B0778FF14C3}|exception\\exception.csproj|c:\\users\\ikinci novbe\\source\\repos\\exception\\exception\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5CB96C-0CF1-4375-B3F1-5B0778FF14C3}|exception\\exception.csproj|solutionrelative:exception\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Extension.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\source\\repos\\Exception\\Exception\\Extension.cs",
+              "RelativeDocumentMoniker": "Exception\\Extension.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\source\\repos\\Exception\\Exception\\Extension.cs",
+              "RelativeToolTip": "Exception\\Extension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T08:22:49.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\source\\repos\\Exception\\Exception\\MovieService.cs",
+              "RelativeDocumentMoniker": "Exception\\MovieService.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\source\\repos\\Exception\\Exception\\MovieService.cs",
+              "RelativeToolTip": "Exception\\MovieService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:24:12.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IMovieService.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\source\\repos\\Exception\\Exception\\IMovieService.cs",
+              "RelativeDocumentMoniker": "Exception\\IMovieService.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\source\\repos\\Exception\\Exception\\IMovieService.cs",
+              "RelativeToolTip": "Exception\\IMovieService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:12:12.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\source\\repos\\Exception\\Exception\\Genre.cs",
+              "RelativeDocumentMoniker": "Exception\\Genre.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\source\\repos\\Exception\\Exception\\Genre.cs",
+              "RelativeToolTip": "Exception\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:09:59.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\source\\repos\\Exception\\Exception\\Movie.cs",
+              "RelativeDocumentMoniker": "Exception\\Movie.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\source\\repos\\Exception\\Exception\\Movie.cs",
+              "RelativeToolTip": "Exception\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:07:22.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\source\\repos\\Exception\\Exception\\Program.cs",
+              "RelativeDocumentMoniker": "Exception\\Program.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\source\\repos\\Exception\\Exception\\Program.cs",
+              "RelativeToolTip": "Exception\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:32:14.374Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

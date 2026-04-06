@@ -1,0 +1,4 @@
+C:\Users\Ikinci Novbe\source\repos\exception\exception\obj\Debug\net8.0\exception.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ikinci Novbe\source\repos\exception\exception\obj\Debug\net8.0\exception.AssemblyInfoInputs.cache
+C:\Users\Ikinci Novbe\source\repos\exception\exception\obj\Debug\net8.0\exception.AssemblyInfo.cs
+C:\Users\Ikinci Novbe\source\repos\exception\exception\obj\Debug\net8.0\exception.csproj.CoreCompileInputs.cache
